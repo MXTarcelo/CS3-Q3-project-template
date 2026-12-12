@@ -10,7 +10,14 @@ The application will be a simple text-based application in the console, played l
 
 ## Specific Requirements
 
-### Functionality (What are the functions of the applications i.e. What can the application do?)
+### User Stories (What are examples of roles and the things they would do in that role?)
+- As a game manager, I would want to be able to change the number of rounds each match
+- As a game manager, I would want to be able to see a summary record of all players and matches
+- As a game manager, ...
+- As a player, I would want to be able to play against the computer
+- As a player, ...
+
+### Functionality (What are the functions of the applications i.e. What can the application do? Based on user stories)
 1. One player mode  
    The application allows the user to play rock paper scissors against the computer. Rounds are played one after the other until the best of x (as indicated in the settings) are met.
 2. Two player mode  
@@ -30,3 +37,7 @@ The application will be a simple text-based application in the console, played l
 2. Auto profile update  
    ...
 
+### Validation Requirements (What are certain rules with regards to the submission and access of data)
+- The majority of menu navigation is done through integer input
+- Access to player profile requires a 6 character password
+- Player profiles with the same name are not allowed
