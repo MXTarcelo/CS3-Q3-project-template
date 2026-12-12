@@ -1,4 +1,4 @@
-# SRS Document (Example)
+# Software Requirements Specification (SRS) Document (Example)
 
 ## Introduction
 ### Title: Rock Paper Scissors App
